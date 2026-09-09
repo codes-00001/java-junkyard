@@ -1,0 +1,78 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft-plus-plus:block/silt"
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "y": 90
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "y": 180
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "y": 270
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 90
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 90,
+        "y": 180
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 180
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 180,
+        "y": 90
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 180,
+        "y": 180
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 180,
+        "y": 270
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 270
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 270,
+        "y": 90
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 270,
+        "y": 180
+      },
+      {
+        "model": "minecraft-plus-plus:block/silt",
+        "x": 270,
+        "y": 270
+      }
+    ]
+  }
+}

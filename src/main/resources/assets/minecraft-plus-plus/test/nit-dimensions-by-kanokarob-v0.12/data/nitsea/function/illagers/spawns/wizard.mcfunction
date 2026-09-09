@@ -1,0 +1,1 @@
+summon illusioner ~ ~ ~ {CustomName:{"translate":"nitsea.name.castle_wizard","fallback":"Castle Wizard"},Tags:[nitIllagerEntity,nitWizard,smithed.entity,smithed.strict],DeathLootTable:"nitsea:entities/pirate",equipment:{"mainhand":{id:"minecraft:bow",count:1}},drop_chances:{"mainhand":0.0f},CanPickUpLoot:0b,PersistenceRequired:1b}

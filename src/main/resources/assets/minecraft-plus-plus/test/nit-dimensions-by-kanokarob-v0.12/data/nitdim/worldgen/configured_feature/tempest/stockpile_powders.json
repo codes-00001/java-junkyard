@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "features": [
+      {
+        "chance": 0.2,
+        "feature": "nitdim:tempest/block_column/light_gray_concrete_powder"
+      },
+      {
+        "chance": 0.2,
+        "feature": "nitdim:tempest/block_column/gray_concrete_powder"
+      },
+      {
+        "chance": 0.2,
+        "feature": "nitdim:tempest/block_column/white_concrete_powder"
+      },
+      {
+        "chance": 0.2,
+        "feature": "nitdim:tempest/block_column/black_concrete_powder"
+      },
+      {
+        "chance": 0.2,
+        "feature": "nitdim:tempest/block_column/cyan_concrete_powder"
+      },
+      {
+        "chance": 0.2,
+        "feature": "nitdim:tempest/block_column/red_concrete_powder"
+      }
+    ],
+    "default": "nitdim:tempest/block_column/light_gray_concrete_powder"
+  }
+}

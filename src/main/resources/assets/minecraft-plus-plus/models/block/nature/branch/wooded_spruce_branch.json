@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft-plus-plus:block/nature/branch/template_wooded_branch",
+  "textures":
+  {
+    "side": "minecraft-plus-plus:block/spruce_trunk_and_branch",
+    "particle": "minecraft:block/spruce_log"
+  }
+}

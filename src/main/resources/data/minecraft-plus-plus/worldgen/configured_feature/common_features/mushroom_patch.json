@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:template",
+  "config": {
+    "templates": [
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:common/mushroom_patch_01"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:common/mushroom_patch_02"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:common/mushroom_patch_03"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:common/mushroom_patch_04"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:common/mushroom_patch_05"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:common/mushroom_patch_06"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:common/mushroom_patch_07"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:common/mushroom_patch_08"
+        }
+      }
+    ]
+  }
+}

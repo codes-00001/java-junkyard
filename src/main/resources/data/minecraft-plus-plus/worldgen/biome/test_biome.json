@@ -1,0 +1,24 @@
+{
+  "attributes": {
+    "minecraft:visual/cloud_height": 275,
+    "minecraft:visual/sky_color": 16711927,
+    "minecraft:visual/fog_color": 3026478
+  },
+  "temperature": -1,
+  "downfall": 0,
+  "has_precipitation": false,
+  "temperature_modifier": "none",
+  "effects": {
+    "water_color": 16777215,
+    "grass_color": 917248,
+    "foliage_color": 16579836
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": [],
+  "features": [
+    [
+      "minecraft-plus-plus:water"
+    ]
+  ]
+}

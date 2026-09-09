@@ -1,0 +1,24 @@
+{
+    "pools": [
+      {
+        "rolls": 1,
+        "entries": [
+          {
+            "type": "minecraft:item",
+            "name": "minecraft:ominous_trial_key",
+            "functions": [
+              {
+                "function": "minecraft:set_components",
+                "components": {
+                  "minecraft:custom_data": {"nitTrialKey":2},
+                  "minecraft:custom_model_data": {"floats":[8602018]},
+                  "minecraft:item_name": {"text":"Ominous Obelisk Key","color":"gold"}
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+  

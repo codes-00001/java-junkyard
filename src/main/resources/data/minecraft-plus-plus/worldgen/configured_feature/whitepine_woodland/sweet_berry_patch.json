@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:template",
+  "config": {
+    "templates": [
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/sweet_berry_patch_01"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/sweet_berry_patch_02"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/sweet_berry_patch_03"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/sweet_berry_patch_04"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/sweet_berry_patch_05"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/sweet_berry_patch_06"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/sweet_berry_patch_07"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/sweet_berry_patch_08"
+        }
+      }
+    ]
+  }
+}

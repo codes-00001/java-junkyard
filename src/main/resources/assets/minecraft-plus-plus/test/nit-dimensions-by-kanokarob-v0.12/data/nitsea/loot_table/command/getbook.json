@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:command",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_custom_data",
+              "tag": "{nitContractBook:1b,nit_particleType:4b}"
+            },
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": "Fleet Manifest",
+                  "author": "The Mayor",
+                  "pages": [
+                    [{"text":""},{"text":"\n\n\n\n\n \u0020 \u0020 \u0020 "},{"translate":"nitsea.contract_book.contents","fallback":"Start your\n          fleet!","color":"dark_blue","click_event":{"action":"run_command","command":"/trigger nitContract set 17"},"hover_event":{"action":"show_text","value":[{"translate":"nitk.contract_book.hover","fallback":"THIS CANNOT BE UNDONE"}]}}]
+                  ]
+                },
+                "minecraft:enchantment_glint_override": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

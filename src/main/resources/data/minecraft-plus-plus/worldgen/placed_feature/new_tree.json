@@ -1,0 +1,9 @@
+{
+  "feature": "minecraft-plus-plus:new_tree",
+  "placement": [
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE"
+    }
+  ]
+}

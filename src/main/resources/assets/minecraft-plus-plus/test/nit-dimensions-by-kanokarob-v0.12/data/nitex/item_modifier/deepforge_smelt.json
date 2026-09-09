@@ -1,0 +1,9 @@
+{
+  "function": "minecraft:filtered",
+  "item_filter": {
+    "items": "#nitdim:deepforge_smeltable"
+  },
+  "on_pass": {
+    "function": "minecraft:furnace_smelt"
+  }
+}

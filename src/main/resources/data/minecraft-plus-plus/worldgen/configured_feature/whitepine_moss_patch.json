@@ -1,0 +1,127 @@
+{
+  "type": "minecraft:vegetation_patch",
+  "config": {
+    "depth": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 2,
+      "max_inclusive": 2
+    },
+    "extra_bottom_block_chance": 0,
+    "extra_edge_column_chance": 0.5,
+    "ground_state": {
+      "type": "minecraft:noise_provider",
+      "noise": {
+        "amplitudes": [
+          1,
+          1,
+          0.75,
+          0.5,
+          1,
+          1
+        ],
+        "firstOctave": -6
+      },
+      "scale": 1,
+      "seed": 1,
+      "states": [
+        {
+          "Name": "minecraft-plus-plus:creeper_moss_block"
+        },
+        {
+          "Name": "minecraft-plus-plus:creeper_moss_block"
+        },
+        {
+          "Name": "minecraft:grass_block"
+        },
+        {
+          "Name": "minecraft:grass_block"
+        },
+        {
+          "Name": "minecraft-plus-plus:silt"
+        },
+        {
+          "Name": "minecraft:coarse_dirt"
+        },
+        {
+          "Name": "minecraft:packed_mud"
+        },
+        {
+          "Name": "minecraft-plus-plus:creeper_moss_block"
+        },
+        {
+          "Name": "minecraft:packed_mud"
+        },
+        {
+          "Name": "minecraft:packed_mud"
+        },
+        {
+          "Name": "minecraft:coarse_dirt"
+        },
+        {
+          "Name": "minecraft:coarse_dirt"
+        },
+        {
+          "Name": "minecraft-plus-plus:silt"
+        },
+        {
+          "Name": "minecraft-plus-plus:silt"
+        },
+        {
+          "Name": "minecraft:coarse_dirt"
+        },
+        {
+          "Name": "minecraft:packed_mud"
+        },
+        {
+          "Name": "minecraft:rooted_dirt"
+        },
+        {
+          "Name": "minecraft:grass_block"
+        },
+        {
+          "Name": "minecraft-plus-plus:creeper_moss_block"
+        },
+        {
+          "Name": "minecraft:grass_block"
+        },
+        {
+          "Name": "minecraft-plus-plus:creeper_moss_block"
+        },
+        {
+          "Name": "minecraft:grass_block"
+        },
+        {
+          "Name": "minecraft-plus-plus:creeper_moss_block"
+        },
+        {
+          "Name": "minecraft:grass_block"
+        },
+        {
+          "Name": "minecraft-plus-plus:creeper_moss_block"
+        },
+        {
+          "Name": "minecraft:grass_block"
+        },
+        {
+          "Name": "minecraft-plus-plus:creeper_moss_block"
+        },
+        {
+          "Name": "minecraft:grass_block"
+        },
+        {
+          "Name": "minecraft-plus-plus:creeper_moss_block"
+        }
+      ]
+    },
+    "replaceable": "#minecraft:moss_replaceable",
+    "surface": "floor",
+    "vegetation_chance": 0,
+    "vegetation_feature": "minecraft-plus-plus:single_block",
+    "vertical_range": 5,
+    "xz_radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 15,
+      "max_inclusive": 15
+    }
+  }
+}

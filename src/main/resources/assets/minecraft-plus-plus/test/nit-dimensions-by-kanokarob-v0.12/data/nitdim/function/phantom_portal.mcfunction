@@ -1,0 +1,1 @@
+execute as @e[tag=nitPhantomPortal] at @s positioned over motion_blocking_no_leaves run function nitdim:create_portal

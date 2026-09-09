@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:block_column",
+  "config": {
+    "direction": "down",
+    "allowed_placement": {
+      "type": "minecraft:true"
+    },
+    "prioritize_tip": false,
+    "layers": [
+      {
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 1,
+          "max_inclusive": 4
+        },
+        "provider": {
+          "type": "minecraft:weighted_state_provider",
+          "entries": [
+            {
+              "weight": 3,
+              "data": {
+                "Name": "minecraft:ancient_debris"
+              }
+            },
+            {
+              "weight": 49,
+              "data": {
+                "Name": "minecraft:deepslate_diamond_ore"
+              }
+            },
+            {
+              "weight": 51,
+              "data": {
+                "Name": "minecraft:deepslate",
+                "Properties": {
+                  "axis": "y"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

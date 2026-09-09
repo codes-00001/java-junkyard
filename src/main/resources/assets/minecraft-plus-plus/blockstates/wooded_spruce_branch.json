@@ -1,0 +1,127 @@
+{
+  "multipart": [
+    {
+      "when": { "facing": "up" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/wooded_spruce_branch"
+      }
+    },
+    {
+      "when": { "facing": "down" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/wooded_spruce_branch",
+        "x": 180
+      }
+    },
+    {
+      "when": { "facing": "north" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/wooded_spruce_branch",
+        "x": 90
+      }
+    },
+    {
+      "when": { "facing": "south" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/wooded_spruce_branch",
+        "x": 270
+      }
+    },
+    {
+      "when": { "facing": "east" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/wooded_spruce_branch",
+        "z": 90
+      }
+    },
+    {
+      "when": { "facing": "west" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/wooded_spruce_branch",
+        "z": 270
+      }
+    },
+    {
+      "when": { "head_connected": "true", "facing": "up" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_head"
+      }
+    },
+    {
+      "when": { "head_connected": "true", "facing": "down"},
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_head",
+        "x": 180
+      }
+    },
+    {
+      "when": { "head_connected": "true", "facing": "north" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_head",
+        "x": 90
+      }
+    },
+    {
+      "when": { "head_connected": "true", "facing": "south" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_head",
+        "x": 270
+      }
+    },
+    {
+      "when": { "head_connected": "true", "facing": "east" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_head",
+        "z": 90
+      }
+    },
+    {
+      "when": { "head_connected": "true", "facing": "west" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_head",
+        "z": 270
+      }
+    },
+    {
+      "when": { "tail_connected": "true", "facing": "up" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_tail"
+      }
+    },
+    {
+      "when": { "tail_connected": "true", "facing": "down"},
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_tail",
+        "x": 180
+      }
+    },
+    {
+      "when": { "tail_connected": "true", "facing": "north" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_tail",
+        "x": 90
+      }
+    },
+    {
+      "when": { "tail_connected": "true", "facing": "south" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_tail",
+        "x": 270
+      }
+    },
+    {
+      "when": { "tail_connected": "true", "facing": "east" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_tail",
+        "z": 90
+      }
+    },
+    {
+      "when": { "tail_connected": "true", "facing": "west" },
+      "apply": {
+        "model": "minecraft-plus-plus:block/nature/branch/spruce_branch_tail",
+        "z": 270
+      }
+    }
+  ]
+}

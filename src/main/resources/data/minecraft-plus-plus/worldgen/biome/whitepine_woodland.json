@@ -1,0 +1,27 @@
+{
+  "attributes": {
+    "minecraft:visual/cloud_height": 192,
+    "minecraft:visual/sky_color": 8631783,
+    "minecraft:visual/fog_color": 9881850,
+    "minecraft:visual/fog_start_distance": 0,
+    "minecraft:visual/fog_end_distance": 340
+  },
+  "temperature": 1,
+  "downfall": 0,
+  "has_precipitation": false,
+  "temperature_modifier": "none",
+  "effects": {
+    "water_color": 6791678,
+    "grass_color": 8828803,
+    "foliage_color": 6857828
+  },
+  "spawners": {},
+  "spawn_costs": {},
+  "carvers": [],
+  "features": [
+    [
+      "minecraft-plus-plus:whitepine_moss_patch",
+      "minecraft-plus-plus:simple_grass"
+    ]
+  ]
+}

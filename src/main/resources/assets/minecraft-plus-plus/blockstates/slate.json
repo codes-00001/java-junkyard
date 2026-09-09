@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "minecraft-plus-plus:block/slate"
+      },
+      {
+        "model": "minecraft-plus-plus:block/slate",
+        "y": 270
+      }
+    ]
+  }
+}

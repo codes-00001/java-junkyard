@@ -1,0 +1,1 @@
+summon minecraft:stray ~ ~ ~ {DeathLootTable:"nitdim:entities/ghost_captain",CustomName:[{"translate":"nitdim.name.ghost_captain","fallback":"Ghost Captain"}],Health:45,PersistenceRequired:1b,equipment:{"mainhand":{id:"minecraft:diamond_sword",count:1}},drop_chances:{"mainhand":0.0f},attributes:[{id:"minecraft:max_health",base:45.0}]}
