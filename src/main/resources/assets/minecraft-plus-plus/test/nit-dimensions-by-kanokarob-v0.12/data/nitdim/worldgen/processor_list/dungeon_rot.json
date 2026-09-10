@@ -1,8 +1,0 @@
-{
-  "processors": [
-    {
-      "integrity": 0.65,
-      "processor_type": "minecraft:block_rot"
-    }
-  ]
-}

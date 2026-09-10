@@ -1,1 +1,0 @@
-summon minecraft:stray ~ ~ ~ {DeathLootTable:"nitdim:entities/ghost_crew",CustomName:[{"translate":"nitdim.name.ghost_crew","fallback":"Ghost Crewmate"}],Health:30,PersistenceRequired:1b,equipment:{"mainhand":{id:"minecraft:iron_sword",count:1}},drop_chances:{"mainhand":0.0f},attributes:[{id:"minecraft:max_health",base:30.0}]}

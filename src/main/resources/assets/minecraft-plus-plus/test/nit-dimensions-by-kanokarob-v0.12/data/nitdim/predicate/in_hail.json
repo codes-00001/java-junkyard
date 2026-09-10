@@ -1,7 +1,0 @@
-{
-  "condition": "minecraft:location_check",
-  "predicate": {
-    "biomes": "nitdim:tempest/hailing_wood",
-    "dimension": "nitdim:tempest"
-  }
-}

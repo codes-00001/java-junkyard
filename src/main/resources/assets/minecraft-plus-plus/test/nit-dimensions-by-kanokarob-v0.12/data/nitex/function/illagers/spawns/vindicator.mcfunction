@@ -1,1 +1,0 @@
-summon minecraft:vindicator ~ ~ ~ {CustomName:[{"translate":"nitx.name.cave_guard","fallback":"Illager Guard"}],PersistenceRequired:1b,Tags:[nitIllagerEntity,nitCaveGuard,smithed.entity,smithed.strict],equipment:{"mainhand":{id:"minecraft:iron_axe",count:1}},drop_chances:{"mainhand":0.0f},DeathLootTable:"nitex:entities/illager_guard"}

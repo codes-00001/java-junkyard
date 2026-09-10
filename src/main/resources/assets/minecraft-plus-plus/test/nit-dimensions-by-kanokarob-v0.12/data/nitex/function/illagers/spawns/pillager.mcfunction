@@ -1,1 +1,0 @@
-summon minecraft:pillager ~ ~ ~ {CustomName:[{"translate":"nitex.name.pyramid_guard","fallback":"Illager Infiltrator"}],PersistenceRequired:1b,Tags:[nitIllagerEntity,nitPyramidGuard,smithed.entity,smithed.strict],equipment:{"mainhand":{id:"minecraft:crossbow",count:1}},drop_chances:{"mainhand":0.0f},DeathLootTable:"nitex:entities/illager_guard"}
