@@ -1,7 +1,10 @@
 {
   "block.minecraft-plus-plus.creeper_moss_block": "Creeper Moss Block",
+  "block.minecraft-plus-plus.creeper_moss_slab": "Creeper Moss Slab",
+  "block.minecraft-plus-plus.creeper_moss_stairs": "Creeper Moss Stairs",
   "block.minecraft-plus-plus.silt": "Silt",
   "block.minecraft-plus-plus.slate": "Slate",
+
   "block.minecraft-plus-plus.spruce_branch": "Spruce Branch",
   "block.minecraft-plus-plus.spruce_trunk": "Spruce Trunk",
   "block.minecraft-plus-plus.wooded_spruce_branch": "Wooded Spruce Branch",

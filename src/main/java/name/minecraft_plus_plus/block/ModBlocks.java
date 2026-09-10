@@ -8,9 +8,7 @@ import net.minecraft.references.BlockItemId;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.MudBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 
@@ -28,6 +26,8 @@ public class ModBlocks
     public static final Block SHALE = register(ModBlockItemIds.SHALE, Block::new, BlockBehaviour.Properties.of().requiresCorrectToolForDrops().sound(SoundType.BASALT));
 
     public static final Block CREEPER_MOSS = register(ModBlockItemIds.CREEPER_MOSS_BLOCK, Block::new, BlockBehaviour.Properties.of().sound(SoundType.MOSS));
+    public static final Block CREEPER_MOSS_SLAB = registerSlab(ModBlockItemIds.CREEPER_MOSS_SLAB, CREEPER_MOSS);
+    public static final Block CREEPER_MOSS_STAIRS = registerStair(ModBlockItemIds.CREEPER_MOSS_STAIRS, CREEPER_MOSS);
 
     public static final Block SILT = register(ModBlockItemIds.SILT, Block::new, BlockBehaviour.Properties.of().sound(SoundType.ROOTED_DIRT));
     public static final Block BROWN_MUD = register(ModBlockItemIds.BROWN_MUD, MudBlock::new, BlockBehaviour.Properties.of().sound(SoundType.ROOTED_DIRT));
@@ -39,6 +39,16 @@ public class ModBlocks
                 .strength(1.5F)
                 .sound(soundType)
                 .ignitedByLava();
+    }
+
+    private static Block registerSlab(final BlockItemId id, final Block base)
+    {
+        return register(id, SlabBlock::new, BlockBehaviour.Properties.ofLegacyCopy(base));
+    }
+
+    private static Block registerStair(final BlockItemId id, final Block base)
+    {
+        return register(id, p -> new StairBlock(base.defaultBlockState(), p), BlockBehaviour.Properties.ofFullCopy(base));
     }
 
     private static Block register(BlockItemId id, Function<BlockBehaviour.Properties, Block> blockFactory, BlockBehaviour.Properties properties)
