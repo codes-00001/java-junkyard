@@ -117,7 +117,7 @@
     "surface": "floor",
     "vegetation_chance": 0,
     "vegetation_feature": "minecraft-plus-plus:single_block",
-    "vertical_range": 5,
+    "vertical_range": 1,
     "xz_radius": {
       "type": "minecraft:uniform",
       "min_inclusive": 15,
