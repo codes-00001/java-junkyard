@@ -1,6 +1,7 @@
 package name.minecraft_plus_plus.block;
 
 import name.minecraft_plus_plus.block.custom.BranchBlock;
+import name.minecraft_plus_plus.block.custom.PebbleBlock;
 import name.minecraft_plus_plus.block.custom.TrunkBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -31,6 +32,10 @@ public class ModBlocks
 
     public static final Block SILT = register(ModBlockItemIds.SILT, Block::new, BlockBehaviour.Properties.of().sound(SoundType.ROOTED_DIRT));
     public static final Block BROWN_MUD = register(ModBlockItemIds.BROWN_MUD, MudBlock::new, BlockBehaviour.Properties.of().sound(SoundType.ROOTED_DIRT));
+
+    public static final Block TEST_BLOCK = register(ModBlockItemIds.TEST_BLOCK, Block::new, BlockBehaviour.Properties.of().sound(SoundType.STONE));
+
+    public static final Block TEST_PEBBLE = register(ModBlockItemIds.TEST_PEBBLE, PebbleBlock::new, BlockBehaviour.Properties.of().sound(SoundType.STONE));
 
     public static BlockBehaviour.Properties trunkAndBranchProperties(final SoundType soundType)
     {

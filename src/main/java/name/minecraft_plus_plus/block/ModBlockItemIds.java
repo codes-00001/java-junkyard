@@ -22,6 +22,10 @@ public class ModBlockItemIds
     public static final BlockItemId CREEPER_MOSS_STAIRS = create("creeper_moss_stairs");
     public static final BlockItemId CREEPER_MOSS_SLAB = create("creeper_moss_slab");
 
+    public static final BlockItemId TEST_BLOCK = create("test_block");
+
+    public static final BlockItemId TEST_PEBBLE = create("test_pebble");
+
 
 
     private static BlockItemId create(String name)
