@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:template",
+  "config": {
+    "templates": [
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/yellow_bloomshroom_patch/yellow_bloomshroom_patch_01"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/yellow_bloomshroom_patch/yellow_bloomshroom_patch_02"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/yellow_bloomshroom_patch/yellow_bloomshroom_patch_03"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/yellow_bloomshroom_patch/yellow_bloomshroom_patch_04"
+        }
+      },
+      {
+        "weight": 1,
+        "data": {
+          "id": "minecraft-plus-plus:whitepine_woodland/yellow_bloomshroom_patch/yellow_bloomshroom_patch_05"
+        }
+      }
+    ]
+  }
+}
