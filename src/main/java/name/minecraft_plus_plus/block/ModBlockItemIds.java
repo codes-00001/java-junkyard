@@ -25,6 +25,7 @@ public class ModBlockItemIds
     public static final BlockItemId TEST_BLOCK = create("test_block");
 
     public static final BlockItemId TEST_PEBBLE = create("test_pebble");
+    public static final BlockItemId YELLOW_BLOOMSHROOM = create("yellow_bloomshroom");
 
 
 

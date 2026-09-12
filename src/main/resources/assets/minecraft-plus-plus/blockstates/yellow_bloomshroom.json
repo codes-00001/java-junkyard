@@ -1,0 +1,76 @@
+{
+  "variants": {
+    "mushroom_amount=1":
+    [
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_1"
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_1",
+        "y": 90
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_1",
+        "y": 180
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_1",
+        "y": 270
+      }
+    ],
+    "mushroom_amount=2":
+    [
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_2"
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_2",
+        "y": 90
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_2",
+        "y": 180
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_2",
+        "y": 270
+      }
+    ],
+    "mushroom_amount=3":
+    [
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_3"
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_3",
+        "y": 90
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_3",
+        "y": 180
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_3",
+        "y": 270
+      }
+    ],
+    "mushroom_amount=4":
+    [
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_4"
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_4",
+        "y": 90
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_4",
+        "y": 180
+      },
+      {
+        "model": "minecraft-plus-plus:block/common/plants/yellow_bloomshroom_4",
+        "y": 270
+      }
+    ]
+  }
+}

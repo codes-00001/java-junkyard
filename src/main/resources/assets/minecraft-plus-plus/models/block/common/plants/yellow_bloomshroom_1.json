@@ -1,0 +1,81 @@
+{
+	"format_version": "1.21.11",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"texture_size": [32, 32],
+	"textures": {
+		"1": "minecraft-plus-plus:block/yellow_bloomshroom",
+		"particle": "minecraft-plus-plus:block/yellow_bloomshroom"
+	},
+	"elements": [
+		{
+			"from": [5, 7, 5],
+			"to": [11, 4, 11],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 7, 7]},
+			"faces": {
+				"north": {"uv": [9.5, 0, 10, 2.5], "texture": "#1"},
+				"east": {"uv": [9.5, 0, 10, 2.5], "texture": "#1"},
+				"south": {"uv": [9.5, 0, 10, 2.5], "texture": "#1"},
+				"west": {"uv": [9.5, 0, 10, 2.5], "texture": "#1"},
+				"up": {"uv": [10, 0.5, 9.5, 0], "texture": "#1"},
+				"down": {"uv": [10, 2, 9.5, 2.5], "texture": "#1"}
+			},
+			"light_emission": 15,
+			"shade": false
+		},
+		{
+			"from": [7, 4, 7],
+			"to": [9, 0.025, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7, 4, 7]},
+			"faces": {
+				"north": {"uv": [9.5, 0, 10, 2.5], "texture": "#1"},
+				"east": {"uv": [9.5, 0, 10, 2.5], "texture": "#1"},
+				"south": {"uv": [9.5, 0, 10, 2.5], "texture": "#1"},
+				"west": {"uv": [9.5, 0, 10, 2.5], "texture": "#1"},
+				"up": {"uv": [10, 0.5, 9.5, 0], "texture": "#1"},
+				"down": {"uv": [10, 2, 9.5, 2.5], "texture": "#1"}
+			},
+			"light_emission": 15,
+			"shade": false
+		},
+		{
+			"from": [5.25, 4.225, 5.275],
+			"to": [10.75, 6.725, 10.775],
+			"rotation": {"angle": 0, "axis": "y", "origin": [6.75, 4.225, 6.775]},
+			"faces": {
+				"north": {"uv": [0, 0, 5.5, 2.5], "texture": "#1"},
+				"east": {"uv": [0, 0, 5.5, 2.5], "texture": "#1"},
+				"south": {"uv": [0, 0, 5.5, 2.5], "texture": "#1"},
+				"west": {"uv": [0, 0, 5.5, 2.5], "texture": "#1"},
+				"up": {"uv": [5.5, 8.5, 0, 3], "texture": "#1"},
+				"down": {"uv": [5.5, 9, 0, 14.5], "texture": "#1"}
+			},
+			"light_emission": 15,
+			"shade": false
+		},
+		{
+			"from": [7.25, 0.25, 7.25],
+			"to": [8.75, 3.75, 8.75],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.25, 0.25, 7.25]},
+			"faces": {
+				"north": {"uv": [6, 0, 9, 7], "texture": "#1"},
+				"east": {"uv": [6, 0, 9, 7], "texture": "#1"},
+				"south": {"uv": [6, 0, 9, 7], "texture": "#1"},
+				"west": {"uv": [6, 0, 9, 7], "texture": "#1"},
+				"down": {"uv": [9, 7.5, 6, 10.5], "texture": "#1"}
+			},
+			"light_emission": 15,
+			"shade": false
+		}
+	],
+	"display": {},
+	"groups": [
+		{
+			"name": "group",
+			"origin": [7, 4, 7],
+			"scope": 0,
+			"color": 0,
+			"children": [0, 1, 2, 3]
+		}
+	]
+}

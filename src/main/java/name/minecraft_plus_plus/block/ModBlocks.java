@@ -1,8 +1,10 @@
 package name.minecraft_plus_plus.block;
 
+import name.minecraft_plus_plus.block.custom.BloomshroomBlock;
 import name.minecraft_plus_plus.block.custom.BranchBlock;
 import name.minecraft_plus_plus.block.custom.PebbleBlock;
 import name.minecraft_plus_plus.block.custom.TrunkBlock;
+import name.minecraft_plus_plus.sound.ModSoundType;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.references.BlockItemId;
@@ -12,6 +14,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.material.PushReaction;
 
 import java.util.function.Function;
 
@@ -35,7 +38,17 @@ public class ModBlocks
 
     public static final Block TEST_BLOCK = register(ModBlockItemIds.TEST_BLOCK, Block::new, BlockBehaviour.Properties.of().sound(SoundType.STONE));
 
-    public static final Block TEST_PEBBLE = register(ModBlockItemIds.TEST_PEBBLE, PebbleBlock::new, BlockBehaviour.Properties.of().sound(SoundType.STONE));
+    public static final Block TEST_PEBBLE = register(ModBlockItemIds.TEST_PEBBLE, PebbleBlock::new, BlockBehaviour.Properties.of()
+            .sound(ModSoundType.CRACK)
+            .noCollision()
+            .instabreak()
+            .pushReaction(PushReaction.DESTROY));
+
+    public static final Block YELLOW_BLOOMSHROOM = register(ModBlockItemIds.YELLOW_BLOOMSHROOM, BloomshroomBlock::new, BlockBehaviour.Properties.of()
+            .sound(SoundType.SHROOMLIGHT)
+            .noCollision()
+            .instabreak()
+            .pushReaction(PushReaction.DESTROY));
 
     public static BlockBehaviour.Properties trunkAndBranchProperties(final SoundType soundType)
     {
