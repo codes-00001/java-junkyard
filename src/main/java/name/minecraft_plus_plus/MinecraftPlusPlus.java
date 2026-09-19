@@ -1,6 +1,8 @@
 package name.minecraft_plus_plus;
 
 import name.minecraft_plus_plus.block.ModBlocks;
+import name.minecraft_plus_plus.entity.ModEntityTypes;
+import name.minecraft_plus_plus.item.ModItems;
 import net.fabricmc.api.ModInitializer;
 import net.minecraft.resources.Identifier;
 import org.slf4j.Logger;
@@ -21,6 +23,10 @@ public class MinecraftPlusPlus implements ModInitializer {
 		// Proceed with mild caution.
 
 		ModBlocks.initialize();
+		ModItems.intialize();
+
+		ModEntityTypes.registerModEntityTypes();
+		ModEntityTypes.registerAttributes();
 
 		LOGGER.info("Hello Fabric world!");
 	}

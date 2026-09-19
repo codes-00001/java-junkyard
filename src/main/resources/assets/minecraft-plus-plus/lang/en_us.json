@@ -11,5 +11,9 @@
   "block.minecraft-plus-plus.spruce_branch": "Spruce Branch",
   "block.minecraft-plus-plus.spruce_trunk": "Spruce Trunk",
   "block.minecraft-plus-plus.wooded_spruce_branch": "Wooded Spruce Branch",
-  "block.minecraft-plus-plus.wooded_spruce_trunk": "Wooded Spruce Trunk"
+  "block.minecraft-plus-plus.wooded_spruce_trunk": "Wooded Spruce Trunk",
+
+  "item.minecraft-plus-plus.test_creeper_spawn_egg": "Test Creeper Spawn Egg",
+
+  "entity.minecraft-plus-plus.test_creeper": "Test Creeper"
 }
