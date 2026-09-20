@@ -67,9 +67,4 @@ public class TestCreeperFlashLayer extends RenderLayer<TestCreeperRenderState, T
                 .order(1)
                 .submitModel(this.model, state, poseStack, renderType, lightCoords, OverlayTexture.NO_OVERLAY, color, null, state.outlineColor, null);
     }
-
-    public boolean isFlashing(TestCreeperRenderState state)
-    {
-        return state.isFlashing;
-    }
 }

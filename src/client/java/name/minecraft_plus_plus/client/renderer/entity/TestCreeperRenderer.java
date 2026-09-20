@@ -37,7 +37,6 @@ public class TestCreeperRenderer extends MobRenderer<TestCreeper, TestCreeperRen
     {
         super.extractRenderState(entity, state, partialTicks);
 
-        state.isFlashing = entity.isFlashing();
         state.isAlive = entity.isAlive();
         state.swelling = entity.getSwelling(partialTicks);
     }

@@ -29,7 +29,6 @@ import net.minecraft.world.level.storage.ValueOutput;
 public class TestCreeper extends Monster
 {
     private static final EntityDataAccessor<Integer> DATA_SWELL_DIR = SynchedEntityData.defineId(TestCreeper.class, EntityDataSerializers.INT);
-    private static final EntityDataAccessor<Boolean> DATA_IS_FLASHING = SynchedEntityData.defineId(TestCreeper.class, EntityDataSerializers.BOOLEAN);
 
     private static final short DEFAULT_MAX_SWELL = 25;
     private static final byte DEFAULT_EXPLOSION_RADIUS = 3;
@@ -104,26 +103,18 @@ public class TestCreeper extends Monster
     {
         super.defineSynchedData(entityData);
         entityData.define(DATA_SWELL_DIR, -1);
-        entityData.define(DATA_IS_FLASHING, false);
     }
 
     @Override
     protected void addAdditionalSaveData(ValueOutput output)
     {
         super.addAdditionalSaveData(output);
-        output.putBoolean("DATA_IS_FLASHING", this.isFlashing());
     }
 
     @Override
     protected void readAdditionalSaveData(ValueInput input)
     {
         super.readAdditionalSaveData(input);
-        this.entityData.set(DATA_IS_FLASHING, input.getBooleanOr("DATA_IS_FLASHING", false));
-    }
-
-    public boolean isFlashing()
-    {
-        return this.entityData.get(DATA_IS_FLASHING);
     }
 
     public int getSwellDir()
@@ -139,7 +130,6 @@ public class TestCreeper extends Monster
     @Override
     public void thunderHit(final ServerLevel level, final LightningBolt lightningBolt) {
         super.thunderHit(level, lightningBolt);
-        this.entityData.set(DATA_IS_FLASHING, true);
     }
 
     private void explodeCreeper()

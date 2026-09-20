@@ -4,7 +4,6 @@ import net.minecraft.client.renderer.entity.state.LivingEntityRenderState;
 
 public class TestCreeperRenderState extends LivingEntityRenderState
 {
-    public boolean isFlashing;
     public boolean isAlive;
     public float swelling;
 }
