@@ -5,7 +5,6 @@ import net.minecraft.client.model.EntityModel;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.client.model.geom.PartPose;
 import net.minecraft.client.model.geom.builders.*;
-import net.minecraft.client.renderer.entity.state.CreeperRenderState;
 import net.minecraft.util.Mth;
 
 public class TestCreeperModel extends EntityModel<TestCreeperRenderState> {
@@ -55,11 +54,16 @@ public class TestCreeperModel extends EntityModel<TestCreeperRenderState> {
         super.setupAnim(state);
         this.head.yRot = state.yRot * (float) (Math.PI / 180.0);
         this.head.xRot = state.xRot * (float) (Math.PI / 180.0);
-        float animationSpeed = state.walkAnimationSpeed;
+
         float animationPos = state.walkAnimationPos;
-        this.back_right_leg.xRot = Mth.cos(animationPos * 0.6662F) * 1.4F * animationSpeed;
-        this.back_left_leg.xRot = Mth.cos(animationPos * 0.6662F + (float) Math.PI) * 1.4F * animationSpeed;
-        this.front_right_leg.xRot = Mth.cos(animationPos * 0.6662F + (float) Math.PI) * 1.4F * animationSpeed;
-        this.front_left_leg.xRot = Mth.cos(animationPos * 0.6662F) * 1.4F * animationSpeed;
+
+        float animationIntesity = state.walkAnimationSpeed;
+
+        float cycle = animationPos * 0.6662F;
+
+        this.back_right_leg.xRot = Mth.cos(cycle) * 1.4F * animationIntesity;
+        this.back_left_leg.xRot = Mth.cos(cycle + (float) Math.PI) * 1.4F * animationIntesity;
+        this.front_right_leg.xRot = Mth.cos(cycle + (float) Math.PI) * 1.4F * animationIntesity;
+        this.front_left_leg.xRot = Mth.cos(cycle) * 1.4F * animationIntesity;
     }
 }
