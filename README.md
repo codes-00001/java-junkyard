@@ -1,9 +1,7 @@
-# MinecraftPlusPlus
+A disorganized collection of incomplete, half-baked features for a prototype of a private Minecraft mod.
 
-## Setup
+Features include: Whitepine Woodland biome, glow-in-the-dark Bloomshrooms and giant boulders. These are only accessible in a custom-made test dimension (since fiddling with existing generation is a nightmare in itself).
 
-For setup instructions, please see the [Fabric Documentation page](https://docs.fabricmc.net/develop/getting-started/creating-a-project#setting-up) related to the IDE that you are using.
+To see the biome for yourself, you need to be in version 26.2 and run this command to enter the dimension.
 
-## License
-
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+/execute in minecraft-plus-plus:customdim run tp ~ ~ ~
